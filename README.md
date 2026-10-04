@@ -21,7 +21,7 @@ Backend에서 시작해서 Full Stack Developer를 목표로 공부하고 있습
 
 <hr>
 
-<!-- <h2>🎥 소백 (YouTube)</h2>
+<h2>🎥 소백 (YouTube)</h2>
 
 <p>
 소프트웨어 마에스트로 18기 준비 및 취업 준비를 병행하며,<br>
@@ -30,7 +30,7 @@ Backend에서 시작해서 Full Stack Developer를 목표로 공부하고 있습
 
 <a href="https://www.youtube.com/@somaHomeProtector">
   <img src="https://img.shields.io/badge/YouTube-소백%20채널%20바로가기-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-</a> -->
+</a>
 
 <hr>
 
