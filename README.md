@@ -89,7 +89,11 @@ Backend에서 시작해서 Full Stack Developer를 목표로 공부하고 있습
 <h2>📕 Latest Blog Posts</h2>
 
 <p>
-블로그 글을 불러오지 못했습니다.<br>
+<a href="https://guswnsgur2276.tistory.com/138">FINNECT 우수상 후기</a><br>
+<a href="https://guswnsgur2276.tistory.com/137">나만의 JS 노트</a><br>
+<a href="https://guswnsgur2276.tistory.com/136">스위프 우수수료 세션 발표 강연자로 참여하다</a><br>
+<a href="https://guswnsgur2276.tistory.com/134">FIN:NECT 챌린지 공모전 본선 진출 후기</a><br>
+<a href="https://guswnsgur2276.tistory.com/133">[TIL] 1일차 웹 서비스 요청-응답 흐름과 프론트엔드 기본 문법</a><br>
 
 </p>
 
